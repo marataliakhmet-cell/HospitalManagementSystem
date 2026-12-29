@@ -24,8 +24,6 @@ Console application in Java for a small hospital. It stores patients, doctors, d
 - **Association:** `Appointment` stores references to an existing patient and doctor.
 - **Composition:** `Appointment` creates its own `AppointmentDetails` object.
 
-UML diagram: [docs/uml-class-diagram.png](docs/uml-class-diagram.png)
-
 ## How to run
 
 IntelliJ IDEA: open the project folder, set a JDK (11 or newer) and run `src/Main.java`.
