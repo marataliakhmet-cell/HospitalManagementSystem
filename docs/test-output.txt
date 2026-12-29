@@ -1,0 +1,27 @@
+PASS | IDs of 4 objects | expected: 1 2 3 4 | actual: 1 2 3 4
+PASS | Constructor: blank name | expected: Unknown | actual: Unknown
+PASS | Constructor: age 130 | expected: 0 | actual: 0
+PASS | Constructor: blank diagnosis | expected: Not assigned | actual: Not assigned
+PASS | Constructor: balance -50 | expected: 0.0 | actual: 0.0
+PASS | Constructor: null name | expected: Unknown | actual: Unknown
+PASS | Constructor: null specialization | expected: Not assigned | actual: Not assigned
+PASS | Constructor: salary NaN | expected: 0.0 | actual: 0.0
+PASS | Setter: blank name | expected: Aruzhan Bekova | actual: Aruzhan Bekova
+PASS | Setter: age 121 | expected: 24 | actual: 24
+PASS | Setter: salary -1000 | expected: 650000.0 | actual: 650000.0
+PASS | Charge 2000 accepted | expected: true | actual: true
+PASS | Balance after charge | expected: 7000.0 | actual: 7000.0
+PASS | Pay 3000 accepted | expected: true | actual: true
+PASS | Balance after payment | expected: 4000.0 | actual: 4000.0
+PASS | Pay 5000 accepted | expected: false | actual: false
+PASS | Charge 0.0 accepted | expected: false | actual: false
+PASS | Pay 0.0 accepted | expected: false | actual: false
+PASS | Charge -100.0 accepted | expected: false | actual: false
+PASS | Pay -100.0 accepted | expected: false | actual: false
+PASS | Charge NaN accepted | expected: false | actual: false
+PASS | Pay NaN accepted | expected: false | actual: false
+PASS | Charge Infinity accepted | expected: false | actual: false
+PASS | Pay Infinity accepted | expected: false | actual: false
+PASS | Balance unchanged | expected: 4000.0 | actual: 4000.0
+PASS | Charge with overflow accepted | expected: false | actual: false
+PASS | Specialization in appointment | expected: Surgeon | actual: Surgeon
